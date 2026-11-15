@@ -115,15 +115,33 @@ if ! shopt -oq posix; then
     . /etc/bash_completion
   fi
 fi
-alias t='st &'
-alias update='sudo apt update'
-alias runc='gcc main.c -o main && ./main'
-alias cls='clear'
-alias q='exit'
+
+alias update='sudo apt update && sudo apt upgrade -y'
+alias clean='sudo apt autoremove -y && sudo apt autoclean'
+alias mem='free -h'
+alias disk='df -h /'
+
+alias gs='git status'
+alias ga='git add .'
+alias gc='git commit -m'
+alias gp='git push'
+alias gl='git log'
+
+crun() {
+    gcc -Wall -Wextra "$1" -o "${1%.c}" && ./"${1%.c}"
+}
+
+alias ob-reload='openbox --reconfigure'
+alias ob-auto='nano ~/.config/openbox/autostart'
+alias ob-rc='nano ~/.config/openbox/rc.xml'
+alias bashrc='nano ~/.bash_aliases && source ~/.bash_aliases'
+
+alias ..='cd ..'
+alias ...='cd ../..'
+alias ll='ls -aLF --color=auto'
 alias rm='rm -i'
 alias cp='cp -i'
 alias mv='mv -i'
 alias ls='ls -a --color=auto'
-alias ll='ls -la'
-alias mc='~/jdk8u504-b01-jre/bin/java -jar ~/.tlauncher/starter/original-TLauncher-2.9378.jar'
 export NO_AT_BRIDGE=1
+

@@ -180,6 +180,11 @@
     <chainQuitKey>C-g</chainQuitKey>
     <!-- Keybindings for desktop switching -->
 <!-- Open Windows / Task Switcher (Alt + Tab দিয়ে) -->
+    <keybind key="S-t">
+        <action name="Execute">
+            <command>lxtask</command>
+        </action>
+    </keybind>
     <keybind key="C-F">
         <action name="Execute">
             <command>xfe</command>
