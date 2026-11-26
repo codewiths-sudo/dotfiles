@@ -116,8 +116,8 @@ if ! shopt -oq posix; then
   fi
 fi
 
-alias update='sudo apt update && sudo apt upgrade -y'
-alias clean='sudo apt autoremove -y && sudo apt autoclean'
+alias update='sudo apt update'
+alias clean='sudo apt autoremove'
 alias mem='free -h'
 alias disk='df -h /'
 
@@ -143,5 +143,10 @@ alias rm='rm -i'
 alias cp='cp -i'
 alias mv='mv -i'
 alias ls='ls -a --color=auto'
-export NO_AT_BRIDGE=1
 
+alias q='exit'
+alias cls='clear'
+
+alias ec="redshift -O 4500"
+
+export NO_AT_BRIDGE=1
