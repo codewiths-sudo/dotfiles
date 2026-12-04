@@ -197,7 +197,7 @@
      </keybind>
     <keybind key="Print">
         <action name="Execute">
-            <command>scrot ~/Pictures/screenshot_%Y-%m-%d_%H-%M-%S.png</command>
+            <command>scrot ~/pictures/screenshot_%Y-%m-%d_%H-%M-%S.png</command>
         </action>
     </keybind>
     <keybind key="C-T">

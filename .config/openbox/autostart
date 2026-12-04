@@ -2,9 +2,9 @@ export XDG_CURRENT_DESKTOP="Openbox"
 export DESKTOP_SESSION="openbox"
 export XDG_CURRENT=0
 
-~/.config/polybar/launch.sh &
+tint2 &
 
-feh --bg-max /home/shayan/Downloads/black-minimal.jpg
+feh --bg-max /home/shayan/downloads/black-minimal.jpg
 
 
 if [-z "$DBUS_SESION_BUS_ADDRESS"]; then
@@ -14,4 +14,3 @@ dbus-update-activation-environment --all &
 
 kill xfconfd
 
-lxpolkit &

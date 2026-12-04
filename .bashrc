@@ -116,6 +116,7 @@ if ! shopt -oq posix; then
   fi
 fi
 
+alias ins='sudo apt install'
 alias update='sudo apt update'
 alias clean='sudo apt autoremove'
 alias mem='free -h'
@@ -142,10 +143,11 @@ alias ll='ls -aLF --color=auto'
 alias rm='rm -i'
 alias cp='cp -i'
 alias mv='mv -i'
-alias ls='ls -a --color=auto'
+alias ls='ls --color=auto'
 
 alias q='exit'
 alias cls='clear'
+alias s='startx'
 
 alias ec="redshift -O 4500"
 
