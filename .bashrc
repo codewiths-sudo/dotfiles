@@ -116,14 +116,15 @@ if ! shopt -oq posix; then
   fi
 fi
 
-alias ins='sudo apt install'
+alias install='sudo apt install'
+alias remove='sudo apt purge'
 alias update='sudo apt update'
 alias clean='sudo apt autoremove'
 alias mem='free -h'
 alias disk='df -h /'
 
 alias gs='git status'
-alias ga='git add .'
+alias ga='git add'
 alias gc='git commit -m'
 alias gp='git push'
 alias gl='git log'

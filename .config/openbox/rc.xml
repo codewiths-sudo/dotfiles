@@ -180,7 +180,7 @@
     <chainQuitKey>C-g</chainQuitKey>
     <!-- Keybindings for desktop switching -->
 <!-- Open Windows / Task Switcher (Alt + Tab দিয়ে) -->
-    <keybind key="S-t">
+    <keybind key="A-t">
         <action name="Execute">
             <command>lxtask</command>
         </action>

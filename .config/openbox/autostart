@@ -6,6 +6,7 @@ tint2 &
 
 feh --bg-max /home/shayan/downloads/black-minimal.jpg
 
+redshift -O 4500 
 
 if [-z "$DBUS_SESION_BUS_ADDRESS"]; then
     eval $(dbus-launch --sh-syntax --exit-with-session)
